@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SolarSystem/SolarSystem.csproj" />
+  <Project Path="SpaceSim/SpaceSim.csproj" />
+</Solution>
